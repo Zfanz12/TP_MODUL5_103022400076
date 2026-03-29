@@ -1,2 +1,8 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿HaloGeneric.SapaUser("Zulfan");
+class HaloGeneric
+{
+    public static void SapaUser<T>(T x)
+    {
+        Console.WriteLine("Halo user " + x);
+    }
+}
